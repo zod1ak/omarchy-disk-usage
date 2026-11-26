@@ -2,8 +2,6 @@
 
 A minimal Omarchy shell plugin: a bar icon that opens a popup showing **used and free space** for every real filesystem — with a fill bar and percentage per disk.
 
-![preview](preview.png)
-
 ## Features
 
 - One row per real filesystem (mount): name, mount path, fill bar, `used · free · %`
