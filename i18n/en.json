@@ -1,0 +1,6 @@
+{
+  "root": "Root",
+  "tooltip": "Disk usage — click for details",
+  "title": "Disk usage",
+  "used.free": "%1 used · %2 free"
+}
